@@ -119,3 +119,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested removal of green square. Removed only the SVG background rectangle, preserved all eight original lettering paths, cropped viewBox to lettering and applied the existing shared monochrome filter (white in dark theme, dark in light theme).
 - Updated intrinsic dimensions and display width. Lint, production build, typecheck and local SVG delivery checks pass. Corrected existing SVG trailing whitespace; diff check passes afterward.
 
+
+## Moving client-brand strip - 8 December 2026
+- Founder requested brands moving across the section. Replaced static seven-logo grid with two identical groups in a CSS transform loop (48 seconds), using fixed-width logo cells and equal inter-group spacing for a seamless repeat.
+- Added explicit pause/resume control, hover/focus pause, accessible names only on the first list and aria-hidden decorative duplicate. Reduced-motion preference disables animation, hides duplicate/control and displays a wrapping static list. Existing logo assets/colours retained.
+- Lint, build, typecheck and diff check pass. Local HTTP verifies two groups, aria-hidden duplicate, one accessible name per brand and pause control. Actual animation, pause interactions and narrow viewport visual checks remain unverified: native Chrome windows are minimized and browser host unavailable.
+
