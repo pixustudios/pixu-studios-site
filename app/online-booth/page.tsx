@@ -298,7 +298,7 @@ export default function OnlineBooth() {
                 track("online_booth_started");
               }}
             >
-              <span className="booth-ticket-copy"><span className="booth-ticket-caption">Your moment awaits</span><span className="booth-ticket-title">Enter the booth</span></span>
+              <span className="booth-ticket-copy"><span className="booth-ticket-title">Enter the booth</span></span>
               <svg className="booth-ticket-door" viewBox="0 0 32 40" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true"><path d="m5 36 1-31 22 1-1 30M3 37h27" /><path className="ticket-door-leaf" d="m7 6 15 4-1 25-15 1 1-30Z" /><path d="m17 21 1 .2" strokeWidth="2.5" /></svg>
             </button>
             <p className="booth-device-note">Best on desktop. Works on mobile too.</p>

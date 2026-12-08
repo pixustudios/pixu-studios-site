@@ -165,3 +165,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested footer page links closer together. Grouped the three links in a labelled navigation element with 16px horizontal / 4px wrapping gaps; removed per-link auto margins that spread them across the footer. Copyright and group remain separately aligned; links wrap on narrow screens.
 - Lint, production build, typecheck, diff check and local HTTP navigation markup check pass. No new tests for this small layout change; visual browser inspection not performed.
 
+
+## Online Booth caption removal - 8 December 2026
+- Removed Your moment awaits from the entry ticket by founder request. Enter the booth remains.
+- Lint, build, typecheck, diff check and local HTTP caption/title checks pass.
+
