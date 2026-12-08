@@ -279,7 +279,7 @@ export default function OnlineBooth() {
        {(entering || closing) && <div className={`booth-curtain-transition${closing ? " is-closing" : ""}`} aria-hidden="true"><span /><span /></div>}
         {step === "landing" && (
           <>
-            <Image className="booth-illustration booth-ink-transparent" src="/online-booth-sketch-facing-right.svg" alt="Simple line sketch of a vintage photobooth facing right with a handwritten PIXÜ sign" width={480} height={620} priority />
+            <Image className="booth-illustration booth-ink-transparent" src="/online-booth-couple-sketch.svg" alt="A couple posing together beside the vintage PIXÜ photobooth, with one holding up a playful pose" width={720} height={620} priority />
             <div className="booth-intro-copy">
             <h2 className="booth-chat-bubble">
               Pull up a friend.

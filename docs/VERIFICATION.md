@@ -182,3 +182,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Decorative icon remains aria-hidden and nonfocusable. Permission wording, buttons and camera lifecycle code unchanged.
 - Lint, production build, typecheck and diff check pass. SVG rendered locally and visually inspected against ivory; full browser permission-step interaction not retested for this illustration-only change.
 
+
+## Couple beside Online Booth - 8 December 2026
+- Founder requested a couple posing next to the booth with connected speech bubble. Added a sibling code-native SVG scene retaining all original booth paths and adding two casually dressed adults leaning together, one posing playfully. Original standalone artwork retained.
+- Updated image dimensions/description and landing grid proportions. Speech bubble tail points left toward the pair on desktop, upward toward them in stacked mobile layout. No camera flow changes.
+- Lint, build, typecheck, diff check and local HTTP scene/bubble/entry checks pass. Rendered SVG scene visually inspected against ivory. Full responsive browser layout not visually tested in this pass.
+
