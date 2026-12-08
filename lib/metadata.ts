@@ -19,9 +19,9 @@ export function pageMetadata(
       type: "website",
       images: [
         {
-          url: new URL("/pixu-photobooth-kiss-black-and-white.jpg", site.url).toString(),
-          width: 1107,
-          height: 806,
+          url: new URL("/pixu-social-preview.png", site.url).toString(),
+          width: 1200,
+          height: 630,
           alt: "A happily documented PIXÜ moment",
         },
       ],
@@ -30,7 +30,7 @@ export function pageMetadata(
       card: "summary_large_image",
       title,
       description,
-      images: [new URL("/pixu-photobooth-kiss-black-and-white.jpg", site.url).toString()],
+      images: [new URL("/pixu-social-preview.png", site.url).toString()],
     },
   };
 }

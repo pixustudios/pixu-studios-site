@@ -1,3 +1,4 @@
+import { AnalyticsPreferences } from "../components/WebAnalytics";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 export const metadata = pageMetadata(
@@ -47,17 +48,18 @@ export default function Privacy() {
       </p>
       <h2>Cookies & analytics</h2>
       <p>
-        No analytics provider is enabled by default. The site includes optional
-        event hooks, which remain inactive until analytics consent is recorded.
-        The camera tool does not need tracking cookies. A configured
-        spam-prevention service may use technical storage; review its current
-        privacy information below.
+        We use optional Vercel Web Analytics to understand visits and page views
+        after you accept analytics. We remove query strings and URL fragments from
+        page URLs before sending pageview events. Enquiry fields and booth
+        photographs are not included, and custom action events are not forwarded.
       </p>
       <p>
-        If analytics is enabled later, the privacy notice must identify the
-        provider and a choice to accept, decline and withdraw consent must be
-        available before non-essential tracking begins.
+        Your choice is stored in this browser. You can decline or withdraw below;
+        withdrawal stops future analytics events. The camera tool does not need
+        tracking cookies. A configured spam-prevention service may use technical storage.
+        See <a href="https://vercel.com/docs/analytics/privacy-policy">Vercel Web Analytics privacy information</a>.
       </p>
+      <AnalyticsPreferences />
       <h2>Contact & your choices</h2>
       <p>
         Contact <a href={`mailto:${site.email}`}>{site.email}</a> about your

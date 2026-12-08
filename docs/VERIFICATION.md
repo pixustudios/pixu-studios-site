@@ -48,3 +48,27 @@ The original design/routes were restored after the checks above. Those earlier r
 - Production HTTP checks on port 3003 passed for home, Experiences, About, Online Booth, Privacy, robots, sitemap, icon, contact redirect, five legacy redirects, 404s, development-preview gates and image optimization.
 - No browser visual, hardware camera or real provider delivery checks performed. No production credentials copied into worktree; no deployment or PR publication performed.
 - Original tests/smoke.mjs has stale assumptions (contact is a redirect and Experiences lacks h1 in committed baseline); targeted HTTP checks above cover actual baseline behavior.
+## SEO and responsive image pass - 8 December 2026
+
+- Homepage title and description now describe London vintage photobooth hire; visible supporting copy includes London.
+- Online Booth uses its own descriptive title rather than the homepage title. Experiences now has one h1; existing heading styles are retained. Homepage Meet the booth now uses h2.
+- Hero uses its actual image dimensions, responsive sizes and the current Next.js preload API. Archive thumbnails and the opened image now declare responsive sizes. Shared route social metadata uses the existing 1200 x 630 preview.
+- ESLint passed; all 25 automated tests passed. Local HTTP checks passed for home, Experiences and Online Booth: 200 responses, distinct titles and one h1 each. Hero preload and archive sizes verified in rendered HTML.
+- Initial production build compiled and passed TypeScript/static generation, then returned a framework security advisory error for installed Next.js 16.4.3. Final retry/typecheck results are recorded below.
+- Browser host unavailable: no visual browser or Lighthouse score claimed. No measured Core Web Vitals improvement claimed.
+- Local development server: http://127.0.0.1:3002. No deployment performed. Production canonical/indexability configuration, Search Console coverage and real-user performance remain unverified. Existing preview/noindex protections retained.
+- Final production build retry and explicit typecheck passed. Framework security warning remains unresolved; dependency upgrade was not included in this pass.
+
+## Security upgrade applied to main checkout - 8 December 2026
+- Fast-forwarded main to 909318e, preserving all uncommitted SEO source edits and both verification entries. Resolved only the log append conflict.
+- npm install reports zero vulnerabilities; lint, all 25 tests, production build, explicit typecheck and diff check pass for the combined changes.
+- Restarted development server on port 3002 with Next.js 16.5.1. HTTP checks confirm 200 responses, SEO titles and one h1 on home, Experiences and Online Booth.
+- Next.js generated its upgrade reminder block in AGENTS.md. No deployment or push performed.
+
+
+## Vercel Web Analytics setup - 8 December 2026
+- Installed @vercel/analytics and mounted a consent-controlled Next.js adapter in the root layout. Added equal accept/decline choices and privacy-page consent withdrawal.
+- beforeSend checks current consent for every event, permits only known public page paths, drops custom events and removes query strings/fragments. Local custom event hooks are not forwarded.
+- Updated privacy notice and README. Lint, build, explicit typecheck, all 25 regression tests and diff check pass. npm install reports zero vulnerabilities.
+- Browser consent interaction and actual Vercel event receipt remain unverified: browser host unavailable and production access to pixu1 is blocked. Code is local only; no analytics dashboard counts or deployment claimed.
+

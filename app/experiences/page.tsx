@@ -5,7 +5,7 @@ import TrackedLink from "../components/TrackedLink";
 import FinalCTA from "../components/FinalCTA";
 import TiltPhoto from "../components/TiltPhoto";
 export const metadata = pageMetadata(
-  "Vintage Photobooth Hire",
+  "Vintage Photobooth Hire in London",
   "Vintage photobooth hire with instant prints and personalised keepsakes. Discover what’s included in the PIXÜ photobooth experience.",
   "/experiences",
 );
@@ -44,9 +44,9 @@ export default function Experiences() {
             />
           </TiltPhoto>
           <div className="detail-copy">
-            <h2>
+            <h1>
               {service.name}
-            </h2>
+            </h1>
             <p>{service.detail}</p>
             <h3 className="eyebrow">The experience includes</h3>
             <ul className="inclusions">

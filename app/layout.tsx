@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import SiteShell from "./components/SiteShell";
+import WebAnalytics from "./components/WebAnalytics";
 
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./modern.css";
-const shareTitle = "pixü | vintage photobooth hire";
+const shareTitle = "Vintage Photobooth Hire London | PIXÜ Studios";
 const shareDescription =
-  "Vintage photobooth experience in London and surrounding areas for brand activations, parties, events, weddings & more. High quality photographs and instant keepsakes, made for the people in the room.";
+  "Vintage photobooth hire in London and surrounding areas for weddings, parties and brand activations. High-quality photographs, instant prints and personalised keepsakes.";
 const shareImage = new URL(
   "/pixu-social-preview.png",
   site.url,
@@ -88,6 +89,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteShell>{children}</SiteShell>
+        <WebAnalytics />
       </body>
     </html>
   );

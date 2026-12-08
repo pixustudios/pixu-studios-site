@@ -1119,6 +1119,7 @@
 .pixu-modern .detail-copy {
   align-self: center;
 }
+.pixu-modern .detail-copy h1,
 .pixu-modern .detail-copy h2 {
   margin-block: 20px;
   font-size: clamp(42px, 4.3vw, 75px);

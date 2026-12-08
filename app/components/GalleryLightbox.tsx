@@ -37,7 +37,7 @@ export default function GalleryLightbox({ images, layout = "masonry", footer }: 
 
   const galleryButton = (image: GalleryImage, index: number, className: string) => (
     <button key={`${image.src}-${index}`} type="button" onClick={() => setSelectedIndex(index)} className={`group relative shrink-0 overflow-hidden bg-[color:var(--panel)] text-left ${className}`} aria-label={`Open ${image.label}`}>
-      <Image src={image.src} alt={image.label} width={900} height={1100} className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.1]" />
+      <Image src={image.src} alt={image.label} width={900} height={1100} sizes={layout === "filmstrip" ? "(max-width: 767px) 208px, 288px" : "(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 560px"} className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.1]" />
     </button>
   );
 
@@ -71,7 +71,7 @@ export default function GalleryLightbox({ images, layout = "masonry", footer }: 
       {selected && selectedIndex !== null && (
         <div className="fixed inset-0 z-[80] flex items-center justify-center bg-[#120f10]/90 p-5" role="dialog" aria-modal="true" aria-label={selected.label}>
           <button type="button" onClick={() => setSelectedIndex(null)} className="absolute right-5 top-5 rounded-xl border border-white/30 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white" aria-label="Close gallery">Close</button>
-          <div className="max-w-4xl"><Image src={selected.src} alt={selected.label} width={1400} height={1600} className="max-h-[78vh] w-auto object-contain" />{layout !== "filmstrip" && (<p className="mt-4 text-center text-[10px] uppercase tracking-[0.2em] text-white/75">{selected.label}</p>)}<div className="mt-4 flex justify-center gap-3"><button type="button" onClick={() => setSelectedIndex((selectedIndex - 1 + images.length) % images.length)} className="rounded-xl border border-white/30 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white">Previous</button><button type="button" onClick={() => setSelectedIndex((selectedIndex + 1) % images.length)} className="rounded-xl border border-white/30 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white">Next</button></div></div>
+          <div className="max-w-4xl"><Image src={selected.src} alt={selected.label} width={1400} height={1600} sizes="(max-width: 935px) 94vw, 896px" className="max-h-[78vh] w-auto object-contain" />{layout !== "filmstrip" && (<p className="mt-4 text-center text-[10px] uppercase tracking-[0.2em] text-white/75">{selected.label}</p>)}<div className="mt-4 flex justify-center gap-3"><button type="button" onClick={() => setSelectedIndex((selectedIndex - 1 + images.length) % images.length)} className="rounded-xl border border-white/30 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white">Previous</button><button type="button" onClick={() => setSelectedIndex((selectedIndex + 1) % images.length)} className="rounded-xl border border-white/30 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white">Next</button></div></div>
         </div>
       )}
     </>

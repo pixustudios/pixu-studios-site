@@ -39,7 +39,7 @@ The production build needs no font-network requests. The test suite uses Node’
 - `lib/enquiry.ts`: shared client/server validation. `app/api/enquiry/route.ts`: protected delivery.
 - `lib/booth.ts`: camera recovery and full-resolution canvas composition.
 - `lib/reviews.ts`: optional server-only Google Places adapter; approved manual fallback.
-- `lib/analytics.ts`: consent-gated event interface with no provider enabled.
+- `lib/analytics.ts`: consent-gated custom event interface; pageviews use the WebAnalytics component.
 - `lib/metadata.ts`, `app/robots.ts`, `app/sitemap.ts`: SEO configuration.
 - `app/globals.css`: tokens and responsive component styles. All original photographs remain in `public/` and `images/`.
 
@@ -115,11 +115,7 @@ The component keeps original review text, ratings, available author avatar/name/
 
 ## Analytics
 
-Nothing is sent to an analytics provider by default. `track()` in `lib/analytics.ts` dispatches `pixu:analytics` browser events only when `pixu-analytics-consent` equals `granted` in localStorage. The payload is an event name only; no enquiry fields, email, photographs or full query-string URL.
-
-To connect your provider, implement a small client adapter that subscribes to `pixu:analytics` and forwards `event.detail.name` to the provider. Mount it only after the provider’s required consent. Add an accessible accept/decline choice with no preselected consent, persist the decision and provide a privacy-page control to withdraw it. On withdrawal, stop/unload the adapter and remove any provider cookies/storage according to its documentation. Update the privacy notice first. Do not enable an invasive provider by simply pasting a script in the layout.
-
-Events: `check_availability_clicked`, `enquiry_started`, `enquiry_submitted`, `gallery_opened`, `instagram_clicked`, `online_booth_started`, `online_booth_completed`, `online_booth_booking_clicked`.
+Vercel Web Analytics is mounted through app/components/WebAnalytics.tsx only after explicit acceptance. Accept/decline controls persist pixu-analytics-consent in localStorage; /privacy provides withdrawal. Every pageview checks current consent, allows only known public routes, and removes query strings and fragments. Custom track() hooks remain local and are not forwarded. No enquiry fields or photos are sent. Enable Web Analytics for the Vercel project and deploy this code before expecting dashboard data.
 
 ## Update content
 
