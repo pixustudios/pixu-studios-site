@@ -142,3 +142,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested no pause/resume control and uninterrupted movement. Removed button, state, hover/focus pause rules and client-component boundary; strip is now server-rendered with CSS-only animation.
 - Reduced-motion static layout and hidden duplicate accessibility treatment retained. Lint, build, typecheck, diff check and local HTTP checks pass; no pause/resume text remains in rendered page.
 
+
+## Smaller newer client logos - 8 December 2026
+- Founder requested Coco Tang, La Mode Darelle and DColour smaller. Reduced their display dimensions approximately 25%: 48px image height, widths 82px / 135px / 48px respectively. Updated responsive size hints; other logos, cells and continuous animation unchanged.
+- Lint, build, typecheck and diff check pass. CSS-only visual sizing refinement; no new tests added.
+
