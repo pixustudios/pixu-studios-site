@@ -270,3 +270,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Reviews now use native horizontal scrolling with mouse drag, touch/trackpad and arrow-key browsing. Automatic movement runs at 32 pixels per second and resumes after 1.2 seconds of inactivity; hover does not pause it. Reduced motion disables automatic movement. Three copies support seamless looping, with duplicates hidden from assistive technology.
 - Lint, all 27 tests, production build, typecheck and diff check pass. Local HTTP markup checked. Loop boundary tests added. Native browser input could not reliably target the local preview, so interactive desktop and physical-phone swipe checks remain unverified.
 
+
+## Hidden review scrollbar - 8 December 2026
+- Hid the review scrollbar using standard and WebKit scrollbar rules. Native horizontal scrolling and automatic movement remain enabled.
+
+- Lint, production build including TypeScript, and diff check pass. CSS-only change.
