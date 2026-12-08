@@ -104,8 +104,8 @@ export default function Home() {
     </SectionShell>
     <SectionShell id="about"><div className="mx-auto max-w-3xl text-center"><h2 className="text-5xl leading-[0.92] text-[color:var(--heading)] sm:text-6xl lg:text-7xl">A tale of Pixü Studios</h2><div className="mt-10 space-y-6 text-base leading-8 text-[color:var(--foreground-soft)] sm:text-lg"><p>In the heart of London, H &amp; D found delight in wandering from one photobooth to another, treasuring each fleeting smile, each captured embrace. From this fondness for photographs and the merriment they bring, a vision was born:</p><p>To fashion a booth not merely for pictures, but for moments — timeless, tender, and joyfully remembered. Thus, Pixü Studios came to be, where memories are not simply taken, but happily documented.</p></div></div></SectionShell>
     <SectionShell id="gallery" alternate><div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between"><div><h2 className="text-5xl text-[color:var(--heading)] sm:text-6xl">Archives</h2></div><p className="max-w-sm text-sm leading-7 text-[color:var(--foreground-soft)]">Scroll through a collection of moments from the room.</p></div><div className="mt-10"><ArchiveGallery images={galleryImages} footer={<a href="https://www.instagram.com/pixustudios" target="_blank" rel="noreferrer" className="archive-instagram-link inline-flex text-[color:var(--brand-red)] underline-offset-4 hover:underline">see more on instagram</a>} /></div></SectionShell>
-    <div className="pixu-modern"><Reviews /></div>
     <BookingSection />
     <SectionShell id="brands"><ClientBrands /></SectionShell>
+    <div className="pixu-modern"><Reviews /></div>
   </main>;
 }

@@ -200,3 +200,17 @@ The original design/routes were restored after the checks above. Those earlier r
 - Image boxes for Coco Tang/La Mode now follow their visible aspect ratio at the unchanged 48px height; visible logo size retained. Both repeated groups share the same slot classes, preserving the loop seam and shared inter-logo gap.
 - Lint, build, typecheck, diff check and local HTTP checks for identical compact slot classes in both groups pass. Browser visual check not performed.
 
+
+## Client reviews section preparation - 8 December 2026
+- Founder requested Google review cards under the brand logos with scrolling. Prepared server-side Reviews placement after brands and a client ReviewStrip with duplicate-hidden/inert loop, pause control, hover/focus pausing, original attribution links and reduced-motion horizontal scrolling.
+- Public listing requests returned only Google Maps shell without listing/review text; web extraction unavailable. Browser review retrieval blocked by minimized Chrome windows. Requested visible Reviews tab or pasted reviewer names/text; no fabricated or sample reviews added.
+- Lint, build, typecheck and diff check passed for initial preparation. No live deployment; genuine review content remains required before completion.
+
+
+## Verified Google reviews and release - 8 December 2026
+- Visible Google Maps listing in the VS Code browser now accessible. Confirmed Pixu Studios, website pixustudios.com, 5.0 / 22 reviews; selected three observed five-star client reviews: Mia CocoTang, She LLa and Brittany Orrin. No aggregate rating is hardcoded into the public section.
+- Captured each original review's Google share link via Share/Copy Link. Added short exact excerpts (each under 25 words), labelled Review excerpt, with author, observed stars and original-review attribution. These are curated snapshots, not automatically refreshed Google data; no paid API activated.
+- Google review originals: https://maps.app.goo.gl/WGgBXCoYMxjGwgUf7 ; https://maps.app.goo.gl/ec4SyVrGcd7d8rzs6 ; https://maps.app.goo.gl/fTe8RdpWsEYMU5rLA .
+- Lint, build, typecheck, diff check and local HTTP assertions pass: reviews follow brands, names/links exist, two loops have six rendered cards with inert/hidden duplicate, pause control present and no wedding copy. Corrected excerpt punctuation after initial check.
+- Desktop review section visually inspected; movement observed. Concurrent user input prevented completing the pause-button click check. Reduced-motion rules and inert duplicate inspected in code; mobile browser review remains unverified.
+

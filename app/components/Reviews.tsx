@@ -1,79 +1,13 @@
-import Image from "next/image";
 import { getReviews } from "@/lib/reviews";
+import ReviewStrip from "./ReviewStrip";
+
 export default async function Reviews() {
   const content = await getReviews();
   if (!content.reviews.length && !content.url) return null;
-  if (!content.reviews.length)
-    return (
-      <section id="reviews" className="container reviews-empty">
-        {content.url && (
-          <a className="text-link" href={content.url}>
-            Read all reviews on Google
-          </a>
-        )}
-      </section>
-    );
-  return (
-    <section id="reviews" className="section container">
-      <div className="section-heading">
-        <h2>A few kind words.</h2>
-      </div>
-      {content.google && (
-        <p className="small">
-          {content.rating} / 5 · {content.count} Google reviews. Selected by
-          Google, ordered by relevance.{" "}
-          <a
-            href="https://support.google.com/contributionpolicy/answer/7400114"
-            className="text-link"
-          >
-            About Google reviews
-          </a>
-        </p>
-      )}
-      <div className="review-grid">
-        {content.reviews.map((review, i) => (
-          <figure key={i}>
-            <p aria-label={`${review.rating} out of 5 stars`}>
-              {"★".repeat(Math.min(5, Math.max(0, Math.round(review.rating))))}
-            </p>
-            <blockquote>“{review.text}”</blockquote>
-            <figcaption>
-              {review.avatar && (
-                <Image
-                  src={review.avatar}
-                  width={36}
-                  height={36}
-                  alt=""
-                  unoptimized
-                  referrerPolicy="no-referrer"
-                />
-              )}
-              <span>
-                {review.authorUrl ? (
-                  <a href={review.authorUrl}>{review.name}</a>
-                ) : (
-                  review.name
-                )}
-                {review.date && <> · {review.date}</>}
-                {review.source && review.url && (
-                  <>
-                    {" "}
-                    · <a href={review.url}>Original review</a>
-                    <span className="google-attribution" translate="no">
-                      Google Maps
-                    </span>
-                  </>
-                )}
-              </span>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-      {content.url && (
-        <a href={content.url} className="text-link">
-          Read all reviews on Google
-        </a>
-      )}
-    </section>
-  );
+  return <section id="reviews" className="section container client-reviews" aria-labelledby="client-reviews-heading">
+    <h2 id="client-reviews-heading">A few kind words.</h2>
+    {content.google && content.rating !== undefined && content.count !== undefined && <p className="small">{content.rating} / 5 &middot; {content.count} Google reviews. Selected by Google, ordered by relevance.</p>}
+    {content.reviews.length > 0 && <ReviewStrip reviews={content.reviews} />}
+    {content.url && <a href={content.url} className="text-link client-review-source" target="_blank" rel="noreferrer">Read client reviews on Google</a>}
+  </section>;
 }

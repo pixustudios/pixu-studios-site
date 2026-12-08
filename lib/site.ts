@@ -7,7 +7,7 @@ export const site = {
   instagram: "https://www.instagram.com/pixustudios",
   tiktok: "https://www.tiktok.com/@pixustudios",
   facebook: "https://www.facebook.com/pixustudios",
-  googleReviewsUrl: "",
+  googleReviewsUrl: "https://www.google.com/maps?cid=8663538873303340974",
   legalName: "",
   postalAddress: "",
   retention: "",
@@ -21,9 +21,15 @@ export type Review = {
   authorUrl?: string;
   avatar?: string;
   date?: string;
+  excerpt?: boolean;
 };
-// Only genuine reviews with permission to reproduce. No sample testimonials.
-export const approvedReviews: Review[] = [];
+// Genuine Google review excerpts, selected at the founder’s request.
+// Verified against the listing and each original share link on 8 December 2026.
+export const approvedReviews: Review[] = [
+  { name: "Mia CocoTang", rating: 5, text: "10/10 experience from start to finish. It was a delight to work with the Pixu team.", source: "Google", url: "https://maps.app.goo.gl/WGgBXCoYMxjGwgUf7", excerpt: true },
+  { name: "She LLa", rating: 5, text: "Amazing photobooth\uD83D\uDCF8 (Pixu) my guests enjoyed & have fun, best souvenir to take home.", source: "Google", url: "https://maps.app.goo.gl/ec4SyVrGcd7d8rzs6", excerpt: true },
+  { name: "Brittany Orrin", rating: 5, text: "The set up was smooth, the quality of the photos was unreal and they were so friendly too!", source: "Google", url: "https://maps.app.goo.gl/fTe8RdpWsEYMU5rLA", excerpt: true },
+];
 export const googleRating: { rating: number; count: number } | null = null;
 export const gallery = [
   {
