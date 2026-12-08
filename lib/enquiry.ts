@@ -1,5 +1,6 @@
 // Questions verified against the public PIXÜ Google booking form on 27 September 2026.
-export const eventTypes = ["Birthday", "Wedding", "Corporate", "Brand Activation", "Private Event/Party", "Other"];
+// The website offers a founder-approved subset of the form’s event choices.
+export const eventTypes = ["Birthday", "Corporate", "Brand Activation", "Private Event/Party", "Other"];
 export const guestCounts = ["Less than 50", "51-100", "101-200", "More than 200"];
 export const boothOptions = ["Digital Only", "Unlimited Prints + Digital"];
 export const referralSources = ["Referral", "Event Attendee", "Facebook", "Instagram", "Tiktok", "Google", "Other"];

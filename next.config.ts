@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   async redirects() {
     return [
+      { source: "/archives/pixu-photobooth-wedding-party-01.webp", destination: "/archives/pixu-photobooth-event-guests-01.webp", permanent: true },
       { source: "/creative-services", destination: "/experiences", permanent: true },
       { source: "/photobooth", destination: "/experiences#photobooth", permanent: true },
       { source: "/photobooth/packages", destination: "/experiences#photobooth", permanent: true },

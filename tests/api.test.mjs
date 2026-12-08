@@ -26,7 +26,7 @@ const valid = {
   email: "guest@example.com",
   phone: "+44 7700 900123",
   date: "2027-10-20",
-  eventType: "Wedding",
+  eventType: "Corporate",
   location: "London",
   eventTime: "7pm", duration: "3 hours", guestCount: "51-100", boothOption: "Digital Only", heardFrom: "Instagram", contactMethod: "Email",
   details: "",

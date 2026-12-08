@@ -147,3 +147,10 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested Coco Tang, La Mode Darelle and DColour smaller. Reduced their display dimensions approximately 25%: 48px image height, widths 82px / 135px / 48px respectively. Updated responsive size hints; other logos, cells and continuous animation unchanged.
 - Lint, build, typecheck and diff check pass. CSS-only visual sizing refinement; no new tests added.
 
+
+## Events-focused wording - 8 December 2026
+- Founder requested removal of wedding references in website text/info, using events, brand activations, parties and more. Updated root search/social description, service description/body and planning answer; removed Wedding from website event choices. Remaining choices continue to map to the existing Google Form without new option values.
+- Renamed gallery image URL to event-guests; original image preserved byte-for-byte via git rename, with permanent redirect for old URL. Updated test fixtures to existing Corporate option. Historical documentation retained.
+- Lint, all 25 tests, production build, explicit typecheck and diff check pass after correcting redirect placement caught during validation. Local HTTP scans of all five public pages contain no wedding reference, including metadata/serialized options; image rename and 308 redirect pass.
+- Separate external Google Form was not edited and may retain its original category. No real enquiry submitted.
+

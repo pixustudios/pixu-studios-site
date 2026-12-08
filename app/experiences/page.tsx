@@ -7,7 +7,7 @@ import FinalCTA from "../components/FinalCTA";
 import TiltPhoto from "../components/TiltPhoto";
 export const metadata = pageMetadata(
   "Vintage Photobooth Hire in London",
-  "London vintage photobooth hire for weddings, parties and brand activations. Explore instant prints, personalised designs and what is included. Enquire for a quote.",
+  "London vintage photobooth hire for events, brand activations, parties and more. Explore instant prints, personalised designs and what is included. Enquire for a quote.",
   "/experiences",
 );
 export default function Experiences() {
@@ -51,7 +51,7 @@ export default function Experiences() {
             <h1>
               {service.name} in London
             </h1>
-            <p>Bring a vintage wooden photobooth to your London wedding, party or brand activation, with high-quality photographs and instant keepsakes for your guests.</p>
+            <p>Bring a vintage wooden photobooth to events, brand activations, parties and more in London, with high-quality photographs and instant keepsakes for your guests.</p>
             <p>{service.detail}</p>
             <h2 className="eyebrow" style={{ fontSize: "inherit" }}>The experience includes</h2>
             <ul className="inclusions">
@@ -79,7 +79,7 @@ export default function Experiences() {
       <section className="container section" aria-labelledby="photobooth-questions">
         <div className="mx-auto max-w-3xl">
           <h2 id="photobooth-questions">Planning your photobooth experience</h2>
-          <p className="mt-5">From wedding photo strips to party keepsakes and branded event prints, explore <Link href="/#gallery" className="underline underline-offset-4">real photographs from PIXÜ events</Link> and <Link href="/about" className="underline underline-offset-4">the story behind the booth</Link>.</p>
+          <p className="mt-5">From event photo strips to party keepsakes and branded event prints, explore <Link href="/#gallery" className="underline underline-offset-4">real photographs from PIXÜ events</Link> and <Link href="/about" className="underline underline-offset-4">the story behind the booth</Link>.</p>
           <div className="mt-8 space-y-6">
             {photoboothFaqs.map(({ question, answer }) => <div key={question}>
               <h3>{question}</h3>

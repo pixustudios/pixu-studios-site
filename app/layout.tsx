@@ -8,7 +8,7 @@ import "./globals.css";
 import "./modern.css";
 const shareTitle = "Vintage Photobooth Hire London | PIXÜ Studios";
 const shareDescription =
-  "Vintage photobooth hire in London and surrounding areas for weddings, parties and brand activations. High-quality photographs, instant prints and personalised keepsakes.";
+  "Vintage photobooth hire in London and surrounding areas for events, brand activations, parties and more. High-quality photographs, instant prints and personalised keepsakes.";
 const shareImage = new URL(
   "/pixu-social-preview.png",
   site.url,
