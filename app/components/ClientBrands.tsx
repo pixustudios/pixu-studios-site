@@ -13,16 +13,12 @@ const brands = [
 export default function ClientBrands() {
   return <div className="client-brands">
     <h2 className="client-brands-heading" id="client-brands-heading">Who we&rsquo;ve worked with</h2>
-    <div className="client-brand-marquee" aria-labelledby="client-brands-heading">
-      <div className="client-brand-track">
-        {[false, true].map(copy => <ul key={String(copy)} className="client-brand-group" aria-hidden={copy ? true : undefined}>
-          {brands.map(brand => <li key={brand.src} className={brand.className ? `${brand.className}-item` : undefined}>
-            <div className="client-logo-surface">
-              <Image src={brand.src} alt={copy ? "" : brand.name} width={brand.width} height={brand.height} sizes={brand.sizes} className={brand.className} />
-            </div>
-          </li>)}
-        </ul>)}
-      </div>
-    </div>
+    <ul className="client-brand-list" aria-labelledby="client-brands-heading">
+      {brands.map(brand => <li key={brand.src} className={brand.className ? `${brand.className}-item` : undefined}>
+        <div className="client-logo-surface">
+          <Image src={brand.src} alt={brand.name} width={brand.width} height={brand.height} sizes={brand.sizes} className={brand.className} />
+        </div>
+      </li>)}
+    </ul>
   </div>;
 }

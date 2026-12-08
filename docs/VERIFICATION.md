@@ -214,3 +214,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Lint, build, typecheck, diff check and local HTTP assertions pass: reviews follow brands, names/links exist, two loops have six rendered cards with inert/hidden duplicate, pause control present and no wedding copy. Corrected excerpt punctuation after initial check.
 - Desktop review section visually inspected; movement observed. Concurrent user input prevented completing the pause-button click check. Reduced-motion rules and inert duplicate inspected in code; mobile browser review remains unverified.
 
+
+## Static client brands, moving reviews - 8 December 2026
+- Founder requested only reviews scroll. Replaced duplicated moving brand groups with one static flex-wrapping list. Removed brand transform animation and its obsolete reduced-motion rules; compact per-brand slots, logo sizes and original colours retained.
+- Review animation, pause control, attribution and reduced-motion behaviour unchanged. Lint, build, typecheck and diff check pass. Local HTTP/code assertions verify one brand list, no brand track/keyframes and six review cards with review animation/control retained. Visual browser check not performed for this small layout update.
+

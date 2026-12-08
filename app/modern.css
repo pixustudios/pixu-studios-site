@@ -2894,20 +2894,11 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .client-logo-surface img.client-logo-dcolour { width: 48px; height: 48px; }
 .client-logo-surface img.client-logo-la-mode { width: 115px; height: 48px; }
 
-.client-brand-marquee { overflow: hidden; width: 100%; margin-top: 36px; }
-.client-brand-track { display: flex; width: max-content; animation: client-brands-travel 48s linear infinite; }
-.client-brand-group { display: flex; flex: 0 0 auto; gap: 32px; list-style: none; margin: 0; padding: 0 32px 0 0; }
-.client-brand-group > li { flex: 0 0 240px; width: 240px; }
-@keyframes client-brands-travel { to { transform: translateX(-50%); } }
+.client-brand-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 32px; list-style: none; margin: 36px 0 0; padding: 0; }
+.client-brand-list > li { flex: 0 1 240px; width: 240px; max-width: 100%; }
 @media (max-width: 640px) {
-  .client-brand-group { gap: 20px; padding-right: 20px; }
-  .client-brand-group > li { flex-basis: 200px; width: 200px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .client-brand-track { animation: none; transform: none; width: 100%; }
-  .client-brand-group { flex: 1 1 auto; width: 100%; padding: 0; flex-wrap: wrap; justify-content: center; gap: 16px; }
-  .client-brand-group[aria-hidden="true"] { display: none; }
-  .client-brand-group > li { flex: 0 1 200px; width: 200px; max-width: 100%; }
+  .client-brand-list { gap: 12px 20px; }
+  .client-brand-list > li { flex-basis: 200px; width: 200px; }
 }
 
 .photobooth-faq { border-bottom: 1px solid var(--border); }
@@ -2973,9 +2964,9 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
   .pixu-modern .booth-brand .booth-welcome-scene .booth-illustration { max-height: clamp(180px, 32svh, 270px); }
 }
 
-.client-brand-group > li.client-logo-coco-tang-item { flex-basis: 108px; width: 108px; }
-.client-brand-group > li.client-logo-dcolour-item { flex-basis: 96px; width: 96px; }
-.client-brand-group > li.client-logo-la-mode-item { flex-basis: 163px; width: 163px; }
+.client-brand-list > li.client-logo-coco-tang-item { flex-basis: 108px; width: 108px; }
+.client-brand-list > li.client-logo-dcolour-item { flex-basis: 96px; width: 96px; }
+.client-brand-list > li.client-logo-la-mode-item { flex-basis: 163px; width: 163px; }
 
 .client-reviews { text-align: center; overflow: hidden; }
 .client-review-window { overflow: hidden; margin-top: 32px; text-align: left; }
