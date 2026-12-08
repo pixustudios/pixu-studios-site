@@ -2908,3 +2908,16 @@ html[data-theme="light"] .client-logo-surface img.client-logo-coco-tang {
 @media (min-width: 641px) and (max-width: 900px) {
   .client-brand-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.client-logo-surface img.client-logo-original,
+html[data-theme="light"] .client-logo-surface img.client-logo-original {
+  width: 90px;
+  filter: none;
+}
+@media (min-width: 901px) {
+  .client-brand-row figure:nth-child(6) { grid-column: 2; }
+  .client-brand-row figure:nth-child(7) { grid-column: 4; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .client-brand-row figure:nth-child(7) { grid-column: 2; }
+}

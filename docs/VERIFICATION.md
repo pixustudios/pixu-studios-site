@@ -103,3 +103,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Five-column brand grid on desktop, three columns at 641-900px, existing single column on mobile. Added accessible Coco Tang alt text and explicit dimensions.
 - Lint, build, typecheck and local homepage/SVG HTTP checks pass. Desktop grid column count was corrected after build (CSS-only); visual inspection unavailable because the preview window was minimized.
 
+
+## DColour Jewellers and La Mode Darelle logos - 8 December 2026
+- Retrieved public og:image assets directly from the supplied official Instagram profiles dcolourjewellers and lamodedarelle. Visually inspected both downloaded images: DColour monogram on white and La Mode Darelle white wordmark on orange. No unrelated logo search results used.
+- Stored original 150x150 JPEGs locally, displayed at 90px with original colours and accessible brand names. Added centered second-row positions for the seven-brand desktop grid and centered final tablet item; existing one-column mobile layout retained.
+- Lint, build, typecheck, diff check and local homepage/image HTTP checks pass. Full responsive visual inspection not performed in this pass.
+
