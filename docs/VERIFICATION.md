@@ -230,3 +230,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested non-clickable names. Review cards now render author names as plain text; shared Google reviews link below remains. Original source URLs remain in review data for provenance.
 - Lint, build, typecheck, diff check and local HTTP checks pass: six plain-name spans, no name anchors, shared Google link retained.
 
+
+## Consistent review author placement - 8 December 2026
+- Founder reported names at differing heights. Converted each review card to a flex column and pushed figcaption to the bottom with automatic top margin, preserving a minimum 24px gap above names. Existing stretched card groups provide equal card height.
+- Lint, production build, typecheck and diff check pass. Desktop native browser screenshot confirms Mia CocoTang, She LLa and Brittany Orrin names share a consistent baseline despite different quote lengths.
+

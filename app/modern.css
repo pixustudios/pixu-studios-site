@@ -2973,11 +2973,11 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .client-review-track { display: flex; width: max-content; }
 .client-review-window[data-moving="true"] .client-review-track { animation: client-reviews-travel 65s linear infinite; }
 .client-review-group { display: flex; flex: 0 0 auto; gap: 24px; padding-right: 24px; align-items: stretch; }
-.client-review-card { width: min(340px, 75vw); flex: 0 0 min(340px, 75vw); margin: 0; padding: 28px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
+.client-review-card { display: flex; flex-direction: column; width: min(340px, 75vw); flex: 0 0 min(340px, 75vw); margin: 0; padding: 28px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
 .client-review-stars { color: var(--accent); letter-spacing: .12em; margin: 0 0 18px; }
 .client-review-card blockquote { margin: 0; }
 .client-review-card blockquote p { font-size: 15px; line-height: 1.8; margin: 0; }
-.client-review-card figcaption { display: flex; flex-direction: column; gap: 7px; margin-top: 24px; font-size: 12px; color: var(--muted); }
+.client-review-card figcaption { display: flex; flex-direction: column; gap: 7px; margin-top: auto; padding-top: 24px; font-size: 12px; color: var(--muted); }
 .client-review-author { color: var(--text); font-weight: 600; }
 .client-review-card figcaption a { text-decoration: underline; text-underline-offset: 3px; }
 .client-review-source { display: inline-block; margin-top: 24px; }
