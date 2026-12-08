@@ -96,3 +96,10 @@ The original design/routes were restored after the checks above. Those earlier r
 - Lint, all 25 regression tests, production build, explicit typecheck and diff check pass. HTTP checks parse JSON-LD and confirm single h1, copy, booking anchor and image size hints.
 - Desktop local screenshot of planning section reviewed. Narrow-window visual check interrupted by user input; no mobile visual claim, Lighthouse score, ranking gain or Core Web Vitals gain claimed. Search Console and Business Profile data not inspected or changed.
 
+- Production release 51d808c: GitHub Vercel status reports success / Deployment has completed. Dashboard: https://vercel.com/pixu1/pixu-studios-site/9PyRbjs9pDYeXHeWDpbExm3W3D9R. Search rankings and field performance remain unmeasured.
+
+## Coco Tang client logo - 8 December 2026
+- Added the official SVG used by https://www.cocotang.co.uk/ in public/brands/coco-tang.svg, source /wp-content/uploads/2026/10/green-logo.svg. Preserved original colours to avoid monochrome filters flattening its background and lettering.
+- Five-column brand grid on desktop, three columns at 641-900px, existing single column on mobile. Added accessible Coco Tang alt text and explicit dimensions.
+- Lint, build, typecheck and local homepage/SVG HTTP checks pass. Desktop grid column count was corrected after build (CSS-only); visual inspection unavailable because the preview window was minimized.
+
