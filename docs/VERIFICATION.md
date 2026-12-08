@@ -219,3 +219,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested only reviews scroll. Replaced duplicated moving brand groups with one static flex-wrapping list. Removed brand transform animation and its obsolete reduced-motion rules; compact per-brand slots, logo sizes and original colours retained.
 - Review animation, pause control, attribution and reduced-motion behaviour unchanged. Lint, build, typecheck and diff check pass. Local HTTP/code assertions verify one brand list, no brand track/keyframes and six review cards with review animation/control retained. Visual browser check not performed for this small layout update.
 
+
+## Simplified review cards - 8 December 2026
+- Founder requested a professional minimal review section. Removed visible pause/resume control, per-card Review excerpt label and Original review on Google Maps text. Stars, quote and client name remain; client names link directly to their verified source reviews, with one shared More reviews on Google Maps link below.
+- Removed client state/boundary and obsolete control styles. CSS scrolling, hover/focus reading pause, reduced-motion bypass and hidden/inert duplicate retained. Brand logos remain static.
+- Lint, production build, typecheck, diff check and local HTTP assertions pass for removed labels/controls, retained sources, six cards and static brand list. No full browser visual check for this text/control removal.
+

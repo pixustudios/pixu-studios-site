@@ -2980,18 +2980,15 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .client-review-card figcaption { display: flex; flex-direction: column; gap: 7px; margin-top: 24px; font-size: 12px; color: var(--muted); }
 .client-review-author { color: var(--text); font-weight: 600; }
 .client-review-card figcaption a { text-decoration: underline; text-underline-offset: 3px; }
-.client-review-pause { display: block; margin: 18px auto 0; padding: 8px 12px; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .client-review-source { display: inline-block; margin-top: 24px; }
 .client-review-window:hover .client-review-track,
-.client-review-window:focus-within .client-review-track,
-.client-review-window[data-paused="true"] .client-review-track { animation-play-state: paused; }
+.client-review-window:focus-within .client-review-track { animation-play-state: paused; }
 @keyframes client-reviews-travel { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .client-review-window { overflow-x: auto; }
   .client-review-window[data-moving="true"] .client-review-track { animation: none; }
-  .client-review-group[aria-hidden="true"], .client-review-pause { display: none; }
+  .client-review-group[aria-hidden="true"] { display: none; }
 }
 
 .client-review-window { max-width: 1020px; margin-inline: auto; }
-.client-review-excerpt { margin: 0 0 10px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .pixu-modern .client-reviews h2 { font-size: clamp(30px, 3vw, 42px); font-style: italic; }
