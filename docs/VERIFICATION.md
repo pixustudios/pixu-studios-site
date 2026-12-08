@@ -275,3 +275,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Hid the review scrollbar using standard and WebKit scrollbar rules. Native horizontal scrolling and automatic movement remain enabled.
 
 - Lint, production build including TypeScript, and diff check pass. CSS-only change.
+
+## Expanded client reviews - 8 December 2026
+- Verified all 22 named five-star reviews in the public Google Maps review list (https://www.google.com/maps?cid=8663538873303340974) via the connected native browser. Added the other 19 reviewers using faithful short excerpts. Original wording and author names retained; no owner responses used. Excerpts omit event categories the founder previously removed.
+- Review strip now cycles through all 22 people before repeating. Existing movement, manual scrolling, hidden scrollbar, plain names and consistent author placement retained.
+- Lint and production build including TypeScript pass. Local HTTP confirms 66 loop cards for 22 unique reviewers, including first and last added authors, and no removed event wording. Diff check passes.

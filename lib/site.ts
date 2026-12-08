@@ -24,11 +24,30 @@ export type Review = {
   excerpt?: boolean;
 };
 // Genuine Google review excerpts, selected at the founder’s request.
-// Verified against the listing and each original share link on 8 December 2026.
+// All 22 verified against the Google Maps listing on 8 December 2026; original share links retained where available.
 export const approvedReviews: Review[] = [
   { name: "Mia CocoTang", rating: 5, text: "10/10 experience from start to finish. It was a delight to work with the Pixu team.", source: "Google", url: "https://maps.app.goo.gl/WGgBXCoYMxjGwgUf7", excerpt: true },
   { name: "She LLa", rating: 5, text: "Amazing photobooth\uD83D\uDCF8 (Pixu) my guests enjoyed & have fun, best souvenir to take home.", source: "Google", url: "https://maps.app.goo.gl/ec4SyVrGcd7d8rzs6", excerpt: true },
   { name: "Brittany Orrin", rating: 5, text: "The set up was smooth, the quality of the photos was unreal and they were so friendly too!", source: "Google", url: "https://maps.app.goo.gl/fTe8RdpWsEYMU5rLA", excerpt: true },
+  { name: "Ayra Anderson", rating: 5, text: "Their equipment is extremely advanced, modern and professional. It was the perfect addition to an event I had held in London.", source: "Google", excerpt: true },
+  { name: "Chelsea May Cachero", rating: 5, text: "Had the best experience with Pix\u00fc \u2014 they went above and beyond from planning to execution.", source: "Google", excerpt: true },
+  { name: "Joshua Santos", rating: 5, text: "High quality photos and an option for airdrop~~ can\u2019t beat it !! Such a seamless experience!!", source: "Google", excerpt: true },
+  { name: "Rondale Cacatian", rating: 5, text: "Great communication before the event with all questions answered and information provided.", source: "Google", excerpt: true },
+  { name: "Michaela Alcid", rating: 5, text: "From start to finish, it was clear that the business owners put a lot of love and care into their setup.", source: "Google", excerpt: true },
+  { name: "Atiya St Omer", rating: 5, text: "We couldn\u2019t have asked for a better photobooth service! Pixu was the highlight of the night, with guests lining up for it the entire event.", source: "Google", excerpt: true },
+  { name: "Glitech Pavel", rating: 5, text: "Pixu Studios delivered an outstanding photography experience from start to finish. Their team was punctual, well-organized and incredibly easy to work with.", source: "Google", excerpt: true },
+  { name: "jessica bapia", rating: 5, text: "our pictures came out amazing!! miss girl was so lovely and accommodating - I wish they had photobooths at every event I went to!", source: "Google", excerpt: true },
+  { name: "Kirby Gifford", rating: 5, text: "They were super lovely to work with, very accommodating and happy to work to any needs we had", source: "Google", excerpt: true },
+  { name: "Rosey Alejo", rating: 5, text: "i have never seen a photo booth like this so easy and so amazing!!", source: "Google", excerpt: true },
+  { name: "Joanna Chu", rating: 5, text: "Best team!! Cutest photos at our event, unlimited pics and would defo recommend for your special day", source: "Google", excerpt: true },
+  { name: "An Lerma", rating: 5, text: "The best portable photobooth out there, attention to detail is phenomenal and cater to any events. Couldnt ask for a better service!", source: "Google", excerpt: true },
+  { name: "flordiliza Canggat", rating: 5, text: "was very friendly and helpful! She made the whole experience smooth and enjoyable. Highly recommended! Thank you Hannah\u2019s team", source: "Google" },
+  { name: "Elizabeth Aguilar", rating: 5, text: "Wonderful photobooth experience, the pictures came out amazing and staff were very friendly", source: "Google" },
+  { name: "Jenny Chen", rating: 5, text: "Loveliest owners, the photo strips came out so nice and cute! Such an amazing experience", source: "Google" },
+  { name: "Joanna", rating: 5, text: "aye best photo booth ever, cool people, cool pictures, what more do you need am i right?", source: "Google", excerpt: true },
+  { name: "Marcel", rating: 5, text: "Amazing! Absolutely Fantastic!", source: "Google" },
+  { name: "Lucie St Lawrence", rating: 5, text: "loved how our pictures turned out , lovely team & would 1000% recommend", source: "Google" },
+  { name: "Rache Elle Ngiyan (Wait-For-Me)", rating: 5, text: "The Photo Booth was amazing.", source: "Google" },
 ];
 export const googleRating: { rating: number; count: number } | null = null;
 export const gallery = [
