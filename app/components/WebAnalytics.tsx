@@ -47,7 +47,7 @@ export default function WebAnalytics() {
       return { ...event, url: url.toString() };
     }} />}
     {choice === null && <aside aria-label="Analytics preference" className="fixed inset-x-4 bottom-4 z-[90] mx-auto max-w-lg rounded-xl border border-[color:var(--line)] bg-[color:var(--background)] p-5 text-sm text-[color:var(--foreground)] shadow-lg">
-      <p>May we use optional visitor statistics to improve this website? We use Vercel Web Analytics. <a href="/privacy" className="underline">Privacy details</a></p>
+      <p>May we use optional visitor statistics to improve your experience? <a href="/privacy" className="underline">Privacy details</a></p>
       <div className="mt-4 flex gap-6">
         <button type="button" className="underline underline-offset-4" onClick={() => choose("granted")}>Accept</button>
         <button type="button" className="underline underline-offset-4" onClick={() => choose("denied")}>Decline</button>

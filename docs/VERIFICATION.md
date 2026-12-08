@@ -109,3 +109,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Stored original 150x150 JPEGs locally, displayed at 90px with original colours and accessible brand names. Added centered second-row positions for the seven-brand desktop grid and centered final tablet item; existing one-column mobile layout retained.
 - Lint, build, typecheck, diff check and local homepage/image HTTP checks pass. Full responsive visual inspection not performed in this pass.
 
+
+## Visitor prompt wording - 8 December 2026
+- Founder requested no Vercel mention in visitor popup. Prompt now reads: May we use optional visitor statistics to improve your experience? Privacy details and Accept/Decline controls retained. Provider disclosure remains on privacy page; analytics behaviour unchanged.
+- Lint, production build, typecheck and diff check pass. Text-only change; no new tests added.
+
