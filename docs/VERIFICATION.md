@@ -36,3 +36,15 @@ The original design/routes were restored after the checks above. Those earlier r
 - Full and production-only `npm audit` checks: zero vulnerabilities.
 - After the update: 23 tests passed, ESLint passed, type generation and TypeScript checks passed, and the production build passed on Next.js 16.4.3.
 - These checks validate the local checkout only. No production deployment was made.
+
+
+## Next.js security upgrade - 8 December 2026
+
+- Ran next upgrade --agent=security. Followed shared and same-major instructions; exact target Next.js 16.5.1.
+- No equivalent local/remote branch or commit found; GitHub open-pull-request API returned no open PRs.
+- Isolated worktree branch security/next-16.5.1; original checkout and its uncommitted SEO edits remain unchanged.
+- Installed next and eslint-config-next 16.5.1; applied compatible npm audit fixes. npm audit reports zero vulnerabilities. Target supports experimental.agentUpgrade, set to security as requested.
+- ESLint, all 25 automated tests, production build, explicit typecheck and git diff --check passed. next --version confirms 16.5.1.
+- Production HTTP checks on port 3003 passed for home, Experiences, About, Online Booth, Privacy, robots, sitemap, icon, contact redirect, five legacy redirects, 404s, development-preview gates and image optimization.
+- No browser visual, hardware camera or real provider delivery checks performed. No production credentials copied into worktree; no deployment or PR publication performed.
+- Original tests/smoke.mjs has stale assumptions (contact is a redirect and Experiences lacks h1 in committed baseline); targeted HTTP checks above cover actual baseline behavior.
