@@ -335,11 +335,19 @@ export default function OnlineBooth() {
         )}
         {step === "permission" && (
           <div className="booth-permission-content">
-            <svg className="booth-permission-camera" width="96" height="78" viewBox="0 0 96 78" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M17 14q-5 0-5 5v25q0 5 5 5l62 1q5 0 5-5V20q0-5-5-5l-62-1Z" />
-              <circle cx="48" cy="32" r="12" /><circle cx="48" cy="32" r="8" />
-              <path d="M44 28q-3 1-3 5M20 26v12M24 26v12M72 30h3M40 50l-3 11 22 .3-3-11M37 61l-10 7q-2 2 1 3h40q3-1 1-3l-10-7M32 67l31 .3" />
-              <circle cx="73" cy="23" r="1.5" fill="currentColor" stroke="none" />
+            <svg className="booth-permission-camera" width="132" height="112" viewBox="0 0 144 122" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M25 38c-5 .2-8 3.2-8 8l1 49c.2 5 3.3 8 8.5 7.7l91-1.6c5-.1 8-3.7 7.7-8.6l-1.7-46.7c-.2-5.3-3.1-8.2-8.3-8.2L25 38Z" />
+              <path d="m23 44 91-1.2M24 95l90-1.4M20 55l12-.2.6 36.2-11.4.2M24 61l4-.1M24 67l4-.1M24 73l4-.1M24 79l4-.1M24 85l4-.1" opacity=".55" />
+              <path d="m42 37 3-13 31-.8 4 13M48 29l22-.5M102 36l.5-7 11-.3.8 7.3" />
+              <path d="m46 36 .9-8.7 26-.6 1.5 9" opacity=".45" />
+              <path d="M99 68c.6 12.5-8.5 22.6-21 23-12.3.4-22.4-8.8-22.7-21.2-.3-12.2 8.8-22.5 21-22.8 12.2-.4 22.1 8.7 22.7 21Z" />
+              <path d="M93 68.8c.3 8.9-6.3 16.2-15.2 16.5-9 .3-16.1-6.2-16.5-15.2-.4-8.8 6.2-16.1 15-16.5 9-.4 16.4 6.2 16.7 15.2Z" />
+              <path d="M68 67c.7-4.6 3.8-7.5 8.2-8.1M69.5 73.5l.3 1.5" strokeWidth="2" />
+              <path d="m102 49 14-.2.2 10.3-14 .3-.2-10.4Z" />
+              <path d="m106 54 6-.1" opacity=".55" />
+              <path d="M17 51c-10-2-11.5 7.8-9.3 17.1 2 8.6 4.5 18.6 10.2 21.8M123 52c9.7 2.7 12.4 12.4 7.3 21.4" opacity=".5" />
+              <path d="m114 10 1.4 6.6 6.6 1.4-6.6 1.4L114 26l-1.4-6.6-6.6-1.4 6.6-1.4L114 10ZM130 28v6M127 31h6" strokeWidth="1.2" />
+              <path d="m32 111 72-1.2" opacity=".3" />
             </svg>
             <h2>Let’s see you.</h2>
             <p>

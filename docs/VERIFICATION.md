@@ -176,3 +176,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Responsive font/padding and max-width prevent the bubble exceeding its content column. No extra asset or animation added.
 - Lint, build, typecheck, diff check and local HTTP heading/entry assertions pass. Visual browser check not performed; existing minimized browser limitation remains.
 
+
+## Camera permission illustration - 8 December 2026
+- Founder requested a better camera icon matching the site. Replaced the webcam-like mark with a custom code-native vintage camera sketch: lens rings, viewfinder, shutter, subtle strap lines and small sparkle. Uses currentColor and the existing slight rotation for theme consistency.
+- Decorative icon remains aria-hidden and nonfocusable. Permission wording, buttons and camera lifecycle code unchanged.
+- Lint, production build, typecheck and diff check pass. SVG rendered locally and visually inspected against ivory; full browser permission-step interaction not retested for this illustration-only change.
+
