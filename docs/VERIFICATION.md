@@ -114,3 +114,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested no Vercel mention in visitor popup. Prompt now reads: May we use optional visitor statistics to improve your experience? Privacy details and Accept/Decline controls retained. Provider disclosure remains on privacy page; analytics behaviour unchanged.
 - Lint, production build, typecheck and diff check pass. Text-only change; no new tests added.
 
+
+## Coco Tang monochrome refinement - 8 December 2026
+- Founder requested removal of green square. Removed only the SVG background rectangle, preserved all eight original lettering paths, cropped viewBox to lettering and applied the existing shared monochrome filter (white in dark theme, dark in light theme).
+- Updated intrinsic dimensions and display width. Lint, production build, typecheck and local SVG delivery checks pass. Corrected existing SVG trailing whitespace; diff check passes afterward.
+

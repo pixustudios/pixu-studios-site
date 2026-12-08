@@ -2900,10 +2900,8 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .footer-google-review > span:last-child { color: var(--brand-action); text-decoration: none; }
 .booth-permission-camera { flex-shrink: 0; margin-bottom: 20px; color: var(--foreground); transform: rotate(-4deg); }
 
-.client-logo-surface img.client-logo-coco-tang,
-html[data-theme="light"] .client-logo-surface img.client-logo-coco-tang {
-  width: 90px;
-  filter: none;
+.client-logo-surface img.client-logo-coco-tang {
+  width: 130px;
 }
 @media (min-width: 641px) and (max-width: 900px) {
   .client-brand-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
