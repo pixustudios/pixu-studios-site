@@ -240,3 +240,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested removal of More reviews on Google Maps beneath the cards. Removed that link and its unused style; review content/source records, author alignment and animation retained. Empty review data now omits the section instead of rendering a link-only heading.
 - Lint, build, typecheck, diff check and local HTTP checks pass: requested link absent and six looping review cards retained.
 
+
+## Reviews continue on hover - 8 December 2026
+- Founder requested reviews not pause when hovered. Removed only the hover animation-play-state selector; keyboard-focus pause and reduced-motion support retained.
+- Lint, production build, typecheck and diff check pass. CSS-only selector removal; no new tests added.
+
