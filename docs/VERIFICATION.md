@@ -72,3 +72,27 @@ The original design/routes were restored after the checks above. Those earlier r
 - Updated privacy notice and README. Lint, build, explicit typecheck, all 25 regression tests and diff check pass. npm install reports zero vulnerabilities.
 - Browser consent interaction and actual Vercel event receipt remain unverified: browser host unavailable and production access to pixu1 is blocked. Code is local only; no analytics dashboard counts or deployment claimed.
 
+
+## Production release - 8 December 2026
+- Published security commit 909318e and SEO/analytics commit edffe56 to origin/main with founder production authorization.
+- GitHub reports Vercel success: Deployment has completed, Production deployment 8391309932 for edffe5687e43ea95f117a25c68c71c7b56cdfb07.
+- Vercel deployment: https://vercel.com/pixu1/pixu-studios-site/xYqeKkhCRcCu9vkWhSpEzyoPmEnF. Live browser review and analytics receipt not verified. Connector/CLI account remains Otherform; Git integration performed deployment.
+
+
+## Live production QA - 8 December 2026
+- https://pixustudios.com: five public pages return 200; each has a distinct title, expected canonical, one h1 and index/follow metadata. robots and sitemap point to the live domain.
+- 66 internal linked resources/assets checked without HTTP failures; 38 linked anchors checked without missing targets. HTTPS and www redirect to canonical apex via 308. Five legacy redirects and contact redirect respond as configured. Missing page and development-only preview routes return 404.
+- Analytics script is JavaScript (200); social preview is PNG (200); optimized hero returns AVIF (200, 15017 bytes at 640px). Security headers present.
+- Empty JSON enquiry with same-site origin returns 400 validation errors; foreign origins return 403. No valid enquiry or real delivery attempted.
+- Native Chrome review confirms homepage layout, hero/booth imagery, new London copy, consent prompt and privacy preference controls. Concurrent user input blocked click-through QA; no consent persistence/withdrawal, gallery keyboard, mobile layout, real camera or analytics dashboard receipt claim.
+- Findings: legacy /reviews redirects to /#reviews, but that anchor is absent when reviews have no configured content. Privacy page still contains business-details-awaiting-confirmation wording. Both predate this release. No live fixes made during this QA pass.
+
+
+## London search relevance pass - 8 December 2026
+- Founder confirmed London and surrounding areas as target and access to Search Console/verified Business Profile. No nationwide coverage, exact travel boundary or extra city pages invented.
+- Added Organization/WebSite JSON-LD on home and linked Service identity on Experiences using existing public business/social information. No unsupported address, ratings, prices or review markup.
+- Expanded London service heading/description and added four visible planning answers from confirmed inclusions. Added contextual links to gallery/About and persistent footer links to service/About pages.
+- Corrected brand logo sizes to 230px and photo-strip sizes to 125px, matching rendered CSS constraints.
+- Lint, all 25 regression tests, production build, explicit typecheck and diff check pass. HTTP checks parse JSON-LD and confirm single h1, copy, booking anchor and image size hints.
+- Desktop local screenshot of planning section reviewed. Narrow-window visual check interrupted by user input; no mobile visual claim, Lighthouse score, ranking gain or Core Web Vitals gain claimed. Search Console and Business Profile data not inspected or changed.
+

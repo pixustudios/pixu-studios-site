@@ -1,12 +1,13 @@
 import Image from "next/image";
-import { experiences, site } from "@/lib/site";
+import Link from "next/link";
+import { experiences, site, photoboothFaqs } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import TrackedLink from "../components/TrackedLink";
 import FinalCTA from "../components/FinalCTA";
 import TiltPhoto from "../components/TiltPhoto";
 export const metadata = pageMetadata(
   "Vintage Photobooth Hire in London",
-  "Vintage photobooth hire with instant prints and personalised keepsakes. Discover what’s included in the PIXÜ photobooth experience.",
+  "London vintage photobooth hire for weddings, parties and brand activations. Explore instant prints, personalised designs and what is included. Enquire for a quote.",
   "/experiences",
 );
 export default function Experiences() {
@@ -25,10 +26,13 @@ export default function Experiences() {
                 "@context": "https://schema.org",
                 "@type": "Service",
                 name: service.name,
+                "@id": new URL("/experiences#photobooth", site.url).toString(),
+                url: new URL("/experiences", site.url).toString(),
                 description: service.description,
                 areaServed: "London",
                 provider: {
                   "@type": "Organization",
+                  "@id": `${site.url}/#organization`,
                   name: site.name,
                   url: site.url,
                 },
@@ -45,10 +49,11 @@ export default function Experiences() {
           </TiltPhoto>
           <div className="detail-copy">
             <h1>
-              {service.name}
+              {service.name} in London
             </h1>
+            <p>Bring a vintage wooden photobooth to your London wedding, party or brand activation, with high-quality photographs and instant keepsakes for your guests.</p>
             <p>{service.detail}</p>
-            <h3 className="eyebrow">The experience includes</h3>
+            <h2 className="eyebrow" style={{ fontSize: "inherit" }}>The experience includes</h2>
             <ul className="inclusions">
               {service.includes.map((item) => (
                 <li key={item}>{item}</li>
@@ -65,12 +70,25 @@ export default function Experiences() {
                 alt={photo.alt}
                 width={photo.width}
                 height={photo.height}
-                sizes="(max-width: 767px) 44vw, 45vw"
+                sizes="125px"
               />
             ))}
           </div>
         </section>
       ))}
+      <section className="container section" aria-labelledby="photobooth-questions">
+        <div className="mx-auto max-w-3xl">
+          <h2 id="photobooth-questions">Planning your photobooth experience</h2>
+          <p className="mt-5">From wedding photo strips to party keepsakes and branded event prints, explore <Link href="/#gallery" className="underline underline-offset-4">real photographs from PIXÜ events</Link> and <Link href="/about" className="underline underline-offset-4">the story behind the booth</Link>.</p>
+          <div className="mt-8 space-y-6">
+            {photoboothFaqs.map(({ question, answer }) => <div key={question}>
+              <h3>{question}</h3>
+              <p className="mt-2">{answer}</p>
+            </div>)}
+          </div>
+          <Link href="#booking" className="text-link mt-6 inline-block">Enquire about your event date</Link>
+        </div>
+      </section>
       <FinalCTA />
     </main>
   );

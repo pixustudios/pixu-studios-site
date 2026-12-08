@@ -98,3 +98,11 @@ export const experiences = [
     note: "Optional guestbooks, premium backdrops and bespoke styling can be discussed with your quote.",
   },
 ];
+
+// Answers use the confirmed inclusions above; prices and travel policies stay enquiry-based.
+export const photoboothFaqs = [
+  { question: "What is included with photobooth hire?", answer: "The vintage photobooth experience includes unlimited booth sessions and instant prints, personalised print design, a digital gallery, props, and a professional attendant for setup and pack down." },
+  { question: "Can the photo prints match our event?", answer: "Personalised print design is included. We can discuss the backdrop and print design around your wedding, party or brand event. Optional guestbooks, premium backdrops and bespoke styling can be discussed with your quote." },
+  { question: "Where can we hire the booth?", answer: "PIXÜ offers vintage photobooth hire in London and surrounding areas. Include your venue or location in your enquiry so we can discuss the setup for your event." },
+  { question: "How do we check availability and get a quote?", answer: "Use the enquiry form below to share your event date, event type, hire duration and preferred photobooth option. Add your venue if you have one. The team will use these details to discuss availability and a quote. No payment is needed to enquire." },
+];
