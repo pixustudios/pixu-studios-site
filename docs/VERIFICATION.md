@@ -188,3 +188,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Updated image dimensions/description and landing grid proportions. Speech bubble tail points left toward the pair on desktop, upward toward them in stacked mobile layout. No camera flow changes.
 - Lint, build, typecheck, diff check and local HTTP scene/bubble/entry checks pass. Rendered SVG scene visually inspected against ivory. Full responsive browser layout not visually tested in this pass.
 
+
+## Restore original booth and move entry - 8 December 2026
+- Founder rejected the couple cartoon; restored the original standalone booth artwork. Retained unused couple SVG as a reversible prior asset.
+- Completed preceding request: removed playful-finishes description and moved entry ticket into the illustration group beneath the booth, labelled Step inside. Existing curtain entry, reduced-motion handling, tracking and return-focus selector preserved.
+- Lint, build, typecheck, diff check and local HTTP checks confirm original artwork/entry and absence of couple/description. Full responsive visual or camera-flow browser testing not performed for this layout change.
+

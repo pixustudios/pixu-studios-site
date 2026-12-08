@@ -279,16 +279,8 @@ export default function OnlineBooth() {
        {(entering || closing) && <div className={`booth-curtain-transition${closing ? " is-closing" : ""}`} aria-hidden="true"><span /><span /></div>}
         {step === "landing" && (
           <>
-            <Image className="booth-illustration booth-ink-transparent" src="/online-booth-couple-sketch.svg" alt="A couple posing together beside the vintage PIXÜ photobooth, with one holding up a playful pose" width={720} height={620} priority />
-            <div className="booth-intro-copy">
-            <h2 className="booth-chat-bubble">
-              Pull up a friend.
-              <br />
-              <em>Or steal a moment.</em>
-            </h2>
-            <p>
-              Choose a layout, take your photos and make them yours with playful finishes.
-            </p>
+            <div className="booth-welcome-scene">
+              <Image className="booth-illustration booth-ink-transparent" src="/online-booth-sketch-facing-right.svg" alt="Line illustration of the vintage PIXÜ photobooth" width={480} height={620} priority />
             <button
               className="booth-entry-ticket"
               disabled={entering}
@@ -298,10 +290,17 @@ export default function OnlineBooth() {
                 track("online_booth_started");
               }}
             >
-              <span className="booth-ticket-copy"><span className="booth-ticket-title">Enter the booth</span></span>
+              <span className="booth-ticket-copy"><span className="booth-ticket-title">Step inside</span></span>
               <svg className="booth-ticket-door" viewBox="0 0 32 40" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true"><path d="m5 36 1-31 22 1-1 30M3 37h27" /><path className="ticket-door-leaf" d="m7 6 15 4-1 25-15 1 1-30Z" /><path d="m17 21 1 .2" strokeWidth="2.5" /></svg>
             </button>
-            <p className="booth-device-note">Best on desktop. Works on mobile too.</p>
+            </div>
+            <div className="booth-intro-copy">
+              <h2 className="booth-chat-bubble">
+                Pull up a friend.
+                <br />
+                <em>Or steal a moment.</em>
+              </h2>
+              <p className="booth-device-note">Best on desktop. Works on mobile too.</p>
             </div>
           </>
         )}

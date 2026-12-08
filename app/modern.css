@@ -2957,10 +2957,18 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
   pointer-events: none;
 }
 
-.pixu-modern .booth-panel.booth-brand { grid-template-columns: 1.2fr 1fr; gap: clamp(24px, 3vw, 40px); }
+.pixu-modern .booth-panel.booth-brand { grid-template-columns: 1fr 1fr; gap: clamp(24px, 3vw, 40px); }
 .pixu-modern .booth-chat-bubble::after { left: -9px; top: calc(50% - 8px); bottom: auto; transform: rotate(45deg); }
 @media (max-width: 600px) {
   .pixu-modern .booth-panel.booth-brand { grid-template-columns: 1fr; gap: 24px; }
   .pixu-modern .booth-brand .booth-illustration { max-height: clamp(200px, 38svh, 290px); }
   .pixu-modern .booth-chat-bubble::after { left: 65%; top: -9px; transform: rotate(135deg); }
+}
+
+.booth-welcome-scene { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.pixu-modern .booth-welcome-scene .booth-entry-ticket { min-height: 60px; padding: 12px 20px; margin-top: 4px; gap: 16px; }
+.pixu-modern .booth-welcome-scene .booth-ticket-title { font-size: 24px; }
+.pixu-modern .booth-welcome-scene .booth-ticket-door { width: 22px; height: 30px; }
+@media (max-width: 600px) {
+  .pixu-modern .booth-brand .booth-welcome-scene .booth-illustration { max-height: clamp(180px, 32svh, 270px); }
 }
