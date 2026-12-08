@@ -2930,3 +2930,29 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
   align-items: center;
   margin-left: auto;
 }
+
+.pixu-modern .booth-brand .booth-intro-copy .booth-chat-bubble {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 12px;
+  padding: clamp(18px, 2.5vw, 28px) clamp(20px, 3vw, 32px);
+  border: 1px solid var(--border);
+  border-radius: 28px 28px 28px 8px;
+  background: var(--surface);
+  font-size: clamp(24px, 3.2vw, 38px);
+  line-height: 1.15;
+}
+.pixu-modern .booth-chat-bubble::after {
+  content: "";
+  position: absolute;
+  left: 28px;
+  bottom: -9px;
+  width: 16px;
+  height: 16px;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transform: rotate(-45deg);
+  pointer-events: none;
+}

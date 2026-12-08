@@ -170,3 +170,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Removed Your moment awaits from the entry ticket by founder request. Enter the booth remains.
 - Lint, build, typecheck, diff check and local HTTP caption/title checks pass.
 
+
+## Online Booth speech bubble - 8 December 2026
+- Styled Pull up a friend / Or steal a moment as a rounded, theme-aware CSS speech bubble with a small decorative tail. Existing heading semantics, wording, italic second line, description and entry control preserved.
+- Responsive font/padding and max-width prevent the bubble exceeding its content column. No extra asset or animation added.
+- Lint, build, typecheck, diff check and local HTTP heading/entry assertions pass. Visual browser check not performed; existing minimized browser limitation remains.
+

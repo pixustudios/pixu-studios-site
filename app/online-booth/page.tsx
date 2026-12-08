@@ -281,7 +281,7 @@ export default function OnlineBooth() {
           <>
             <Image className="booth-illustration booth-ink-transparent" src="/online-booth-sketch-facing-right.svg" alt="Simple line sketch of a vintage photobooth facing right with a handwritten PIXÜ sign" width={480} height={620} priority />
             <div className="booth-intro-copy">
-            <h2>
+            <h2 className="booth-chat-bubble">
               Pull up a friend.
               <br />
               <em>Or steal a moment.</em>
