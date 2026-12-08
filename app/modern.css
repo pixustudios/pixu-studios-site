@@ -1071,8 +1071,7 @@
 .pixu-modern .footer-bottom .copyright {
   margin: 0;
 }
-.pixu-modern .footer-bottom > a {
-  margin-left: auto;
+.pixu-modern .footer-page-links a {
   font-size: 12px;
   min-height: 32px;
   display: inline-flex;
@@ -2923,3 +2922,11 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .photobooth-faq[open] .photobooth-faq-icon::after { display: none; }
 .photobooth-faq-answer { padding: 0 42px 24px 0; }
 .photobooth-faq-answer p { margin: 0; }
+
+.pixu-modern .footer-page-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: center;
+  margin-left: auto;
+}

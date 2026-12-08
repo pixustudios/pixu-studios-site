@@ -160,3 +160,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Existing events-focused copy and booking links retained. Lint, build, typecheck, diff check and local HTTP assertions for four disclosures, summary elements, answer content and no wedding references pass.
 - Native Chrome preview attempted but minimized-window error prevented interactive/visual browser QA; no claim of tested click/keyboard behaviour made.
 
+
+## Compact footer navigation - 8 December 2026
+- Founder requested footer page links closer together. Grouped the three links in a labelled navigation element with 16px horizontal / 4px wrapping gaps; removed per-link auto margins that spread them across the footer. Copyright and group remain separately aligned; links wrap on narrow screens.
+- Lint, production build, typecheck, diff check and local HTTP navigation markup check pass. No new tests for this small layout change; visual browser inspection not performed.
+
