@@ -131,3 +131,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Optimized/cropped reviewed outputs into sibling transparent PNGs, preserving source JPEGs. Brand strip now uses shared white/dark theme filter and explicit aspect ratios/display sizes.
 - Lint, production build, typecheck and diff check pass. Local HTTP checks confirm both PNGs are served and referenced by home; alpha-channel checks confirm fully transparent and opaque pixels. Full browser visual review remains unverified.
 
+
+## Client logo size balance - 8 December 2026
+- Founder requested newer logos similar in size to original brands. Reduced Coco Tang, DColour and La Mode Darelle to a 64px image height while preserving object-contain aspect ratios and per-brand widths. Existing original logo sizes, cells and animation unchanged.
+- Updated responsive size hints and restored punctuation in two original brand accessible names.
+- Lint, production build, typecheck and diff check pass. Full visual comparison in browser not performed in this pass.
+

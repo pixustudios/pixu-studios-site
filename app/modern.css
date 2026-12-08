@@ -2891,11 +2891,9 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .footer-google-review > span:last-child { color: var(--brand-action); text-decoration: none; }
 .booth-permission-camera { flex-shrink: 0; margin-bottom: 20px; color: var(--foreground); transform: rotate(-4deg); }
 
-.client-logo-surface img.client-logo-coco-tang {
-  width: 130px;
-}
-.client-logo-surface img.client-logo-dcolour { width: 100px; }
-.client-logo-surface img.client-logo-la-mode { width: 180px; }
+.client-logo-surface img.client-logo-coco-tang { width: 110px; height: 64px; }
+.client-logo-surface img.client-logo-dcolour { width: 64px; height: 64px; }
+.client-logo-surface img.client-logo-la-mode { width: 180px; height: 64px; }
 
 .client-brand-marquee { overflow: hidden; width: 100%; margin-top: 36px; }
 .client-brand-track { display: flex; width: max-content; animation: client-brands-travel 48s linear infinite; }
