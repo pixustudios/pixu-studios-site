@@ -137,3 +137,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Updated responsive size hints and restored punctuation in two original brand accessible names.
 - Lint, production build, typecheck and diff check pass. Full visual comparison in browser not performed in this pass.
 
+
+## Continuous client-logo movement - 8 December 2026
+- Founder requested no pause/resume control and uninterrupted movement. Removed button, state, hover/focus pause rules and client-component boundary; strip is now server-rendered with CSS-only animation.
+- Reduced-motion static layout and hidden duplicate accessibility treatment retained. Lint, build, typecheck, diff check and local HTTP checks pass; no pause/resume text remains in rendered page.
+

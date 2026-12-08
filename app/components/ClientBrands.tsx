@@ -1,7 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { useState } from "react";
 
 const brands = [
   { src: "/brands/on-the-run-official.png", name: "OTR Club — On The Run Club", width: 600, height: 95, sizes: "230px", className: "client-logo-otr" },
@@ -14,10 +11,9 @@ const brands = [
 ];
 
 export default function ClientBrands() {
-  const [paused, setPaused] = useState(false);
   return <div className="client-brands">
     <h2 className="client-brands-heading" id="client-brands-heading">Who we&rsquo;ve worked with</h2>
-    <div className="client-brand-marquee" aria-labelledby="client-brands-heading" data-paused={paused}>
+    <div className="client-brand-marquee" aria-labelledby="client-brands-heading">
       <div className="client-brand-track">
         {[false, true].map(copy => <ul key={String(copy)} className="client-brand-group" aria-hidden={copy ? true : undefined}>
           {brands.map(brand => <li key={brand.src}>
@@ -28,8 +24,5 @@ export default function ClientBrands() {
         </ul>)}
       </div>
     </div>
-    <button type="button" className="client-brand-pause" aria-pressed={paused} onClick={() => setPaused(value => !value)}>
-      {paused ? "Resume logo movement" : "Pause logo movement"}
-    </button>
   </div>;
 }
