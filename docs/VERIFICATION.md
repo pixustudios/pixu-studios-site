@@ -255,3 +255,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested four more stars above reviews. Decorative heading now has five matching outlined SVG stars in a centered row. Screen-reader section heading retained; no rating data changed.
 - Lint, build, typecheck, diff check and local HTTP five-star count pass.
 
+
+## Booking caption removal - 8 December 2026
+- Removed Made for your occasion from shared booking section at founder request. Form and remaining supporting content retained.
+- Lint, build, typecheck, diff check and local HTTP checks on home/Experiences pass.
+
