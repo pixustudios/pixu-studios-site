@@ -80,11 +80,14 @@ export default function Experiences() {
         <div className="mx-auto max-w-3xl">
           <h2 id="photobooth-questions">Planning your photobooth experience</h2>
           <p className="mt-5">From event photo strips to party keepsakes and branded event prints, explore <Link href="/#gallery" className="underline underline-offset-4">real photographs from PIXÜ events</Link> and <Link href="/about" className="underline underline-offset-4">the story behind the booth</Link>.</p>
-          <div className="mt-8 space-y-6">
-            {photoboothFaqs.map(({ question, answer }) => <div key={question}>
-              <h3>{question}</h3>
-              <p className="mt-2">{answer}</p>
-            </div>)}
+          <div className="photobooth-faqs mt-8">
+            {photoboothFaqs.map(({ question, answer }) => <details key={question} className="photobooth-faq">
+              <summary>
+                <h3>{question}</h3>
+                <span className="photobooth-faq-icon" aria-hidden="true" />
+              </summary>
+              <div className="photobooth-faq-answer"><p>{answer}</p></div>
+            </details>)}
           </div>
           <Link href="#booking" className="text-link mt-6 inline-block">Enquire about your event date</Link>
         </div>

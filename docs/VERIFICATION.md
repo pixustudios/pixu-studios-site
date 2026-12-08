@@ -154,3 +154,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Lint, all 25 tests, production build, explicit typecheck and diff check pass after correcting redirect placement caught during validation. Local HTTP scans of all five public pages contain no wedding reference, including metadata/serialized options; image rename and 308 redirect pass.
 - Separate external Google Form was not edited and may retain its original category. No real enquiry submitted.
 
+
+## Expandable planning FAQs - 8 December 2026
+- Founder requested toggled/dropdown answers. Converted four questions to native details/summary disclosures, closed initially with independent open states and CSS plus/minus indicators. Native keyboard interaction works without additional JavaScript; all answer content stays server-rendered.
+- Existing events-focused copy and booking links retained. Lint, build, typecheck, diff check and local HTTP assertions for four disclosures, summary elements, answer content and no wedding references pass.
+- Native Chrome preview attempted but minimized-window error prevented interactive/visual browser QA; no claim of tested click/keyboard behaviour made.
+
