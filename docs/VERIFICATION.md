@@ -225,3 +225,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Removed client state/boundary and obsolete control styles. CSS scrolling, hover/focus reading pause, reduced-motion bypass and hidden/inert duplicate retained. Brand logos remain static.
 - Lint, production build, typecheck, diff check and local HTTP assertions pass for removed labels/controls, retained sources, six cards and static brand list. No full browser visual check for this text/control removal.
 
+
+## Plain reviewer names - 8 December 2026
+- Founder requested non-clickable names. Review cards now render author names as plain text; shared Google reviews link below remains. Original source URLs remain in review data for provenance.
+- Lint, build, typecheck, diff check and local HTTP checks pass: six plain-name spans, no name anchors, shared Google link retained.
+

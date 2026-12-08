@@ -10,7 +10,7 @@ export default function ReviewStrip({ reviews }: { reviews: Review[] }) {
             <p className="client-review-stars" aria-label={review.rating + " out of 5 stars"}>{"\u2605".repeat(Math.min(5, Math.max(0, Math.round(review.rating))))}</p>
             <blockquote><p>{review.text}</p></blockquote>
             <figcaption>
-              <span className="client-review-author">{(review.url || review.authorUrl) ? <a href={review.url || review.authorUrl} target="_blank" rel="noreferrer">{review.name}</a> : review.name}</span>
+              <span className="client-review-author">{review.name}</span>
               {review.date && <span>{review.date}</span>}
             </figcaption>
           </figure>)}
