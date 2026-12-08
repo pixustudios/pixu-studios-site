@@ -235,3 +235,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder reported names at differing heights. Converted each review card to a flex column and pushed figcaption to the bottom with automatic top margin, preserving a minimum 24px gap above names. Existing stretched card groups provide equal card height.
 - Lint, production build, typecheck and diff check pass. Desktop native browser screenshot confirms Mia CocoTang, She LLa and Brittany Orrin names share a consistent baseline despite different quote lengths.
 
+
+## Review-section link removal - 8 December 2026
+- Founder requested removal of More reviews on Google Maps beneath the cards. Removed that link and its unused style; review content/source records, author alignment and animation retained. Empty review data now omits the section instead of rendering a link-only heading.
+- Lint, build, typecheck, diff check and local HTTP checks pass: requested link absent and six looping review cards retained.
+

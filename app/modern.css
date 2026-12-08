@@ -2980,7 +2980,6 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .client-review-card figcaption { display: flex; flex-direction: column; gap: 7px; margin-top: auto; padding-top: 24px; font-size: 12px; color: var(--muted); }
 .client-review-author { color: var(--text); font-weight: 600; }
 .client-review-card figcaption a { text-decoration: underline; text-underline-offset: 3px; }
-.client-review-source { display: inline-block; margin-top: 24px; }
 .client-review-window:hover .client-review-track,
 .client-review-window:focus-within .client-review-track { animation-play-state: paused; }
 @keyframes client-reviews-travel { to { transform: translateX(-50%); } }
