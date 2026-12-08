@@ -260,3 +260,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Removed Made for your occasion from shared booking section at founder request. Form and remaining supporting content retained.
 - Lint, build, typecheck, diff check and local HTTP checks on home/Experiences pass.
 
+
+## Lowercase footer labels - 8 December 2026
+- Founder requested lowercase page links. Updated labels to photobooth hire in london, about pixu (with original umlaut) and privacy & cookies. Destinations and spacing retained.
+- Lint, build, typecheck and diff check pass. Text-only change.
+

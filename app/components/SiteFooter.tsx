@@ -17,9 +17,9 @@ export default function SiteFooter() {
         © 2026 PIXU STUDIOS
       </p>
       <nav className="footer-page-links" aria-label="Footer navigation">
-      <Link href="/experiences">Photobooth hire in London</Link>
-      <Link href="/about">About PIXÜ</Link>
-      <Link href="/privacy">Privacy & cookies</Link>
+      <Link href="/experiences">photobooth hire in london</Link>
+      <Link href="/about">about pixü</Link>
+      <Link href="/privacy">privacy & cookies</Link>
       </nav></div>
     </footer>
   );
