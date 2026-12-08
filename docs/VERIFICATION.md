@@ -125,3 +125,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Added explicit pause/resume control, hover/focus pause, accessible names only on the first list and aria-hidden decorative duplicate. Reduced-motion preference disables animation, hides duplicate/control and displays a wrapping static list. Existing logo assets/colours retained.
 - Lint, build, typecheck and diff check pass. Local HTTP verifies two groups, aria-hidden duplicate, one accessible name per brand and pause control. Actual animation, pause interactions and narrow viewport visual checks remain unverified: native Chrome windows are minimized and browser host unavailable.
 
+
+## Transparent DColour and La Mode Darelle logos - 8 December 2026
+- Founder requested removal of profile-image boxes. Used image-editing skill on the existing official profile assets to produce transparent monochrome cutouts. Rejected first outputs with artifacts; visually reviewed refined black-on-transparent outputs against white before integration.
+- Optimized/cropped reviewed outputs into sibling transparent PNGs, preserving source JPEGs. Brand strip now uses shared white/dark theme filter and explicit aspect ratios/display sizes.
+- Lint, production build, typecheck and diff check pass. Local HTTP checks confirm both PNGs are served and referenced by home; alpha-channel checks confirm fully transparent and opaque pixels. Full browser visual review remains unverified.
+

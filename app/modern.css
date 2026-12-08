@@ -2894,11 +2894,8 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .client-logo-surface img.client-logo-coco-tang {
   width: 130px;
 }
-.client-logo-surface img.client-logo-original,
-html[data-theme="light"] .client-logo-surface img.client-logo-original {
-  width: 90px;
-  filter: none;
-}
+.client-logo-surface img.client-logo-dcolour { width: 100px; }
+.client-logo-surface img.client-logo-la-mode { width: 180px; }
 
 .client-brand-marquee { overflow: hidden; width: 100%; margin-top: 36px; }
 .client-brand-track { display: flex; width: max-content; animation: client-brands-travel 48s linear infinite; }
