@@ -2890,9 +2890,9 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 .footer-google-review > span:last-child { color: var(--brand-action); text-decoration: none; }
 .booth-permission-camera { flex-shrink: 0; margin-bottom: 20px; color: var(--foreground); transform: rotate(-4deg); }
 
-.client-logo-surface img.client-logo-coco-tang { width: 82px; height: 48px; }
+.client-logo-surface img.client-logo-coco-tang { width: 60px; height: 48px; }
 .client-logo-surface img.client-logo-dcolour { width: 48px; height: 48px; }
-.client-logo-surface img.client-logo-la-mode { width: 135px; height: 48px; }
+.client-logo-surface img.client-logo-la-mode { width: 115px; height: 48px; }
 
 .client-brand-marquee { overflow: hidden; width: 100%; margin-top: 36px; }
 .client-brand-track { display: flex; width: max-content; animation: client-brands-travel 48s linear infinite; }
@@ -2972,3 +2972,7 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 @media (max-width: 600px) {
   .pixu-modern .booth-brand .booth-welcome-scene .booth-illustration { max-height: clamp(180px, 32svh, 270px); }
 }
+
+.client-brand-group > li.client-logo-coco-tang-item { flex-basis: 108px; width: 108px; }
+.client-brand-group > li.client-logo-dcolour-item { flex-basis: 96px; width: 96px; }
+.client-brand-group > li.client-logo-la-mode-item { flex-basis: 163px; width: 163px; }

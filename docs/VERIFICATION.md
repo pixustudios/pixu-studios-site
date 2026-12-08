@@ -194,3 +194,9 @@ The original design/routes were restored after the checks above. Those earlier r
 - Completed preceding request: removed playful-finishes description and moved entry ticket into the illustration group beneath the booth, labelled Step inside. Existing curtain entry, reduced-motion handling, tracking and return-focus selector preserved.
 - Lint, build, typecheck, diff check and local HTTP checks confirm original artwork/entry and absence of couple/description. Full responsive visual or camera-flow browser testing not performed for this layout change.
 
+
+## Compact smaller-logo slots - 8 December 2026
+- Founder requested less space after Coco Tang, DColour and La Mode Darelle. Added individual item widths matching the logos' contained visible width plus the existing 24px side padding, instead of giving each a 240px desktop/200px mobile slot.
+- Image boxes for Coco Tang/La Mode now follow their visible aspect ratio at the unchanged 48px height; visible logo size retained. Both repeated groups share the same slot classes, preserving the loop seam and shared inter-logo gap.
+- Lint, build, typecheck, diff check and local HTTP checks for identical compact slot classes in both groups pass. Browser visual check not performed.
+
