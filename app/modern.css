@@ -2990,4 +2990,5 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 
 .client-review-window { max-width: 1020px; margin-inline: auto; }
 
-.client-review-mark { display: block; margin-inline: auto; color: var(--foreground-soft); }
+.client-review-mark { display: flex; justify-content: center; gap: 10px; margin-inline: auto; color: var(--foreground-soft); }
+.client-review-star { flex: 0 0 38px; }

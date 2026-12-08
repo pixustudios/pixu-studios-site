@@ -250,3 +250,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested replacing A few kind words with a star. Added a small decorative outlined star, and retained Client reviews as a screen-reader-only heading for section navigation.
 - Lint, build, typecheck, diff check and local HTTP checks pass: old heading absent, star and accessible label present, six looping review cards retained.
 
+
+## Five-star review decoration - 8 December 2026
+- Founder requested four more stars above reviews. Decorative heading now has five matching outlined SVG stars in a centered row. Screen-reader section heading retained; no rating data changed.
+- Lint, build, typecheck, diff check and local HTTP five-star count pass.
+
