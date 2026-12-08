@@ -245,3 +245,8 @@ The original design/routes were restored after the checks above. Those earlier r
 - Founder requested reviews not pause when hovered. Removed only the hover animation-play-state selector; keyboard-focus pause and reduced-motion support retained.
 - Lint, production build, typecheck and diff check pass. CSS-only selector removal; no new tests added.
 
+
+## Star above client reviews - 8 December 2026
+- Founder requested replacing A few kind words with a star. Added a small decorative outlined star, and retained Client reviews as a screen-reader-only heading for section navigation.
+- Lint, build, typecheck, diff check and local HTTP checks pass: old heading absent, star and accessible label present, six looping review cards retained.
+

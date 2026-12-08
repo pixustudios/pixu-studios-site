@@ -2989,4 +2989,5 @@ html[data-theme="light"] .home-hero-wordmark { filter: brightness(0); }
 }
 
 .client-review-window { max-width: 1020px; margin-inline: auto; }
-.pixu-modern .client-reviews h2 { font-size: clamp(30px, 3vw, 42px); font-style: italic; }
+
+.client-review-mark { display: block; margin-inline: auto; color: var(--foreground-soft); }
